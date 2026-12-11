@@ -11,3 +11,5 @@ From the repository root, run `python src/summary.py examples/tickets.csv` with 
 - [Maintenance and ownership](docs/handover.md)
 - [Acceptance checklist](docs/acceptance-checklist.md)
 - [Change history](CHANGELOG.md)
+
+Supply a readable UTF-8 CSV with one column named status. A header alone gives zero. Invalid input produces an error on standard error and a non-zero exit code.
